@@ -1,0 +1,4 @@
+* [Installation instructions](https://docs.anaconda.com/anaconda/install/linux/)
+  * Install dependencies `apt-get install libgl1-mesa-glx libegl1-mesa libxrandr2 libxrandr2 libxss1 libxcursor1 libxcomposite1 libasound2 libxi6 libxtst6`
+* [Verify installation](https://docs.anaconda.com/anaconda/install/verify-install/) 
+* Open Anaconda Navigator with the command `anaconda-navigator`
