@@ -1,5 +1,5 @@
-[Auto-sklearn installation guide](https://automl.github.io/auto-sklearn/master/installation.html)
-
+* After [installing anaconda](https://github.com/GitDro/tech-tips/wiki/Anaconda-linux-install)
+* [Auto-sklearn installation guide](https://automl.github.io/auto-sklearn/master/installation.html)
 * note need to install compilers, and adding `conda-forge` to channels:
 
 ```
