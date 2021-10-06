@@ -5,4 +5,4 @@
 * [Verify installation](https://docs.anaconda.com/anaconda/install/verify-install/) 
 * Open Anaconda Navigator with the command `anaconda-navigator`
 
-`EDIT` just don't use anaconda, python `venv`s are your friends 
+`EDIT` just don't use anaconda, python [virtual environments](https://github.com/GitDro/tech-tips/wiki/venv) are your friends 
