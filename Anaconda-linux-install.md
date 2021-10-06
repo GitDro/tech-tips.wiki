@@ -4,3 +4,5 @@
   * `bash ~/Downloads/Anaconda3-2021.05-Linux-x86_64.sh`
 * [Verify installation](https://docs.anaconda.com/anaconda/install/verify-install/) 
 * Open Anaconda Navigator with the command `anaconda-navigator`
+
+`EDIT` just don't use anaconda, python `venv`s are your friends 
