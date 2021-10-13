@@ -10,3 +10,7 @@
 * `usethis::create_github_token()`
 * Use as normal, enter PTA instead of password.
 
+## Useful links
+
+* [Set-up gist](https://gist.github.com/Z3tt/3dab3535007acf108391649766409421)
+* [Credential caching](https://happygitwithr.com/credential-caching.html#credential-caching)
