@@ -8,7 +8,8 @@
 ## Create PAT
 
 * `usethis::create_github_token()`
-* Use as normal, enter PTA instead of password.
+* Use as normal, enter PTA instead of password
+* `credentials::set_github_pat("YourPAT")`
 
 ## Useful links
 
