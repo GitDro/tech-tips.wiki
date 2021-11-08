@@ -1,3 +1,5 @@
+[Python venv source](https://medium.com/wealthy-bytes/the-easiest-way-to-use-a-python-virtual-environment-with-git-401e07c39cde)
+
 Within project directory run:
 
 `python3 -m venv my-env-name`
