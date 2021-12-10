@@ -2,7 +2,7 @@
 
 Within project directory run:
 
-`python3 -m venv my-env-name` or could always make it [hidden](https://code.visualstudio.com/docs/python/environments_ with:
+`python3 -m venv my-env-name` or could always make it [hidden](https://code.visualstudio.com/docs/python/environments) with:
 
 `python3 -m venv .my-venv-name`
 
