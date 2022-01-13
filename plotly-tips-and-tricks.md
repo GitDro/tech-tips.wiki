@@ -1,4 +1,4 @@
-### Rendering animated plots in vscode
+### [Rendering animated plots in vscode](https://plotly.com/python/animations/)
 
 If using plotly.express, the default renderer can be changed:
 
@@ -16,7 +16,7 @@ If using `plotly.graph_objects` you can change the default renderer as above or 
 
 ---
 
-Using `fig.show("notebook")` and `fig.show("notebook_connected")` do result in animations working for me.
+Using `fig.show("notebook")` and `fig.show("notebook_connected")` do result in [animations](https://plotly.com/python/animations/) working for me.
 
 [Source](https://github.com/microsoft/vscode-jupyter/issues/4364#issuecomment-830132169)
 
