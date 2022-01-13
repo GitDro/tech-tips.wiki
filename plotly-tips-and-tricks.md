@@ -19,3 +19,9 @@ If using `plotly.graph_objects` you can change the default renderer as above or 
 Using `fig.show("notebook")` and `fig.show("notebook_connected")` do result in animations working for me.
 
 [Source](https://github.com/microsoft/vscode-jupyter/issues/4364#issuecomment-830132169)
+
+---
+
+### [Writing images](https://plotly.com/python/static-image-export/)
+
+`fig.write_image("images/fig1.png")`
