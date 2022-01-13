@@ -18,6 +18,8 @@ If using `plotly.graph_objects` you can change the default renderer as above or 
 
 Using `fig.show("notebook")` and `fig.show("notebook_connected")` do result in [animations](https://plotly.com/python/animations/) working for me.
 
+**Note:** `fig.show("notebook")` also needed for plot to show up in exported HTML files.
+
 [Source](https://github.com/microsoft/vscode-jupyter/issues/4364#issuecomment-830132169)
 
 ---
