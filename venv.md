@@ -15,3 +15,10 @@ While working with git:
 * ignore env from source control `echo 'my-env-name' > .gitignore`
 * instead save requirements with `pip3 freeze > requirements.txt`
 
+---
+
+Install needed packages on another machine:
+
+* cd to the directory where requirements.txt is located.
+* activate your virtualenv.
+* run: `pip install -r requirements.txt` in your shell.
