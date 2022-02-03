@@ -10,6 +10,7 @@ Scattered tech notes
 * [R on linux and git PAT](https://github.com/GitDro/tech-tips/wiki/R-linux---Git-credentials)
 * [Git modified on WSL](https://github.com/GitDro/tech-tips/wiki/Git-shows-all-files-as-modified-on-WSL)
 * [Another git process seems to be running in this repository](https://github.com/GitDro/tech-tips/wiki/Another-git-process-seems-to-be-running-in-this-repository)
+* [Git push stuck](https://github.com/GitDro/tech-tips/wiki/git-push-stuck)
 
 
 ### Cuda
