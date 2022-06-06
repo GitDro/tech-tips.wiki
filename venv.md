@@ -22,3 +22,11 @@ Install needed packages on another machine:
 * cd to the directory where requirements.txt is located.
 * activate your virtualenv.
 * run: `pip install -r requirements.txt` in your shell.
+
+---
+
+When creating new branch right in vscode:
+
+To push the current branch and set the remote as upstream, use
+
+    `git push --set-upstream origin branch-name`
